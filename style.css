@@ -1,0 +1,99 @@
+section p1{
+    padding: 0 80px;
+
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #f8f8f8;  
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+#header a img {
+    width: auto;
+    height: 50px;
+    display: block;
+}
+
+#navbar{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+#navbar li {
+    position: relative;
+
+}
+
+#navbar li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a:active{
+    color: #f700ff;
+}
+
+#navbar li a:active::after, 
+#navbar li a:hover::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 20px;
+    width: 30%;
+    height: 2px;
+    background-color: #791b7c;
+}
+
+#hero {
+    background-image: url(img/Bela.jpeg);
+    background-size: cover;
+    background-position: top 25% right 0;
+    width: 100%;
+    height: 90vh;
+    padding: 0 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#hero h4 {
+    color: #f700ff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+#hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+#hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: green;
+}
+#hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+#hero button {
+    background-color: #f700ff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
